@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MR Coffee</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- my style -->
+    <link rel="stylesheet" href="../CSS/aboutus.css" />
+    <!-- Alpine JS -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <!-- App -->
+    <script src="../js/app.js"></script>
+  </head>
+  <body>
+    <!-- navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">MR<span>Coffee.</span></a>
+      <div class="navbar-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="#about">About Us</a>
+        <a href="index.html#contact">Contact Us</a>
+      </div>
+
+      <div class="navbar-extra" x-data>
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart-button">
+          <i data-feather="shopping-cart"></i>
+          <span class="quantity-badge" x-show="$store.cart.quantity" x-text="$store.cart.quantity"></span>
+        </a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!-- Search Form start -->
+      <div class="search-form">
+        <input type="search" id="search-box" placeholder="search here..." />
+        <label for="search-box"><i data-feather="search"></i></label>
+      </div>
+      <!-- Search Form end -->
+    </nav>
+
+    <!-- About Section start -->
+    <section id="about" class="about">
+      <h2><span>About</span> Us</h2>
+      <div class="row">
+        <div class="about-img">
+          <img src="../img/aboutus.png" alt="Tentang Kami" />
+        </div>
+        <div class="content">
+          <h3>CEO & Founder</h3>
+          <p>
+            Mr. Susanto founded MR COFFEE out of his deep love for local coffee culture. With years of experience in the culinary world, he envisioned a space where people can enjoy high-quality coffee with warmth, community, and passion at
+            its core.
+          </p>
+          <h3>Mission Section</h3>
+          <p>To serve premium, freshly brewed coffee sourced from trusted local farmers, while consistently delivering heartfelt service in a cozy and welcoming environment.</p>
+          <h3>Vision Section</h3>
+          <p>To become a leading, innovative local coffee brand that proudly celebrates authentic Indonesian coffee culture and delivers a truly unforgettable and inspiring coffee experience.</p>
+          <h3>Company Story Section</h3>
+          <p>
+            MR COFFEE began as a small coffee stall in 2021, founded by Mr. Susanto with a simple dream: to share his passion for authentic coffee. Through dedication and consistent quality, it has grown into a favorite destination for
+            coffee lovers.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About Section end -->
+
+    <!-- Footer Start -->
+    <footer>
+      <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="#about">About Us</a>
+        <a href="index.html#contact">Contact Us</a>
+      </div>
+
+      <div class="credit">
+        <p>Created by <a href="">Muhammad Mirza</a>. | &copy; 2025.</p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Feather Icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- Javascript -->
+    <script src="../js/script.js"></script>
+  </body>
+</html>
